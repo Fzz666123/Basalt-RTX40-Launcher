@@ -4,7 +4,7 @@ Basalt-RTX40 Launche
 Basalt-RTX40 启动器
 
 
-https://github.com/FahadAlAlawi/Basalt-RTX40#basalt-rtx40
+https://github.com/FahadAlAlawi/Basalt-RTX40
 
 该项目是为了方便自己使用Basalt-RTX40找Deepseek写的启动器，需要python环境才能运行
 
